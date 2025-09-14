@@ -1,0 +1,18 @@
+{
+  "id": "user-001",
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "avatar": "/placeholder-user.jpg",
+  "role": "admin",
+  "preferences": {
+    "theme": "light",
+    "currency": "USD",
+    "notifications": true
+  },
+  "profile": {
+    "company": "Tech Corp",
+    "position": "Financial Analyst",
+    "phone": "+1 (555) 123-4567",
+    "location": "New York, NY"
+  }
+}
